@@ -1,4 +1,4 @@
-i build software and break ai models.
+i build software.
 
 ```txt
 currently  →  llm red-teaming, small tools that do one thing well
